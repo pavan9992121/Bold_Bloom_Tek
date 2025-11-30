@@ -1,0 +1,391 @@
+/* About Us Page Styles */
+
+/* Hero Section */
+.hero-about {
+  background: linear-gradient(135deg, rgba(30, 58, 95, 0.98) 0%, rgba(15, 31, 53, 0.95) 100%);
+  color: var(--white);
+  padding: 100px 0;
+  text-align: center;
+}
+
+.hero-about h1 {
+  font-size: 48px;
+  margin: 0 0 18px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.hero-about p {
+  font-size: 16px;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+/* Mission Section */
+.mission-section {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.mission-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.mission-content h2 {
+  font-size: 36px;
+  color: var(--navy);
+  margin-bottom: 28px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.mission-content p {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 18px;
+  font-weight: 400;
+}
+
+/* Core Values Section */
+.core-values-section {
+  background: #f9fafb;
+  padding: 80px 0;
+}
+
+.core-values-section h2 {
+  font-size: 36px;
+  color: var(--navy);
+  text-align: center;
+  margin-bottom: 48px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 28px;
+  margin-bottom: 28px;
+}
+
+.value-card {
+  background: var(--white);
+  padding: 32px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.value-card h3 {
+  color: var(--navy);
+  font-size: 18px;
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.value-card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Brand Promise Section */
+.brand-promise-section {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.brand-promise-section h2 {
+  font-size: 36px;
+  color: var(--navy);
+  margin-bottom: 12px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.brand-promise-section > .container > p {
+  max-width: 800px;
+  margin: 0 auto 48px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+.promises-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 28px;
+}
+
+.promise-card {
+  background: var(--navy);
+  color: var(--white);
+  padding: 36px;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.promise-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(10, 58, 99, 0.2);
+}
+
+.promise-card h3 {
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.promise-card p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+  font-weight: 400;
+  opacity: 0.95;
+}
+
+/* Why Choose Us Section */
+.why-choose-about {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.why-choose-about h2 {
+  font-size: 36px;
+  color: var(--navy);
+  margin-bottom: 48px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 24px;
+}
+
+.feature-item {
+  background: #f0f4f8;
+  padding: 28px;
+  border-radius: 8px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.feature-item:hover {
+  transform: translateY(-4px);
+  background: #e8ecf3;
+}
+
+.feature-number {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 12px;
+  letter-spacing: -0.5px;
+}
+
+.feature-text {
+  font-size: 13px;
+  color: var(--navy);
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.3px;
+}
+
+/* Approach Section */
+.approach-section {
+  background: #f9fafb;
+  padding: 80px 0;
+}
+
+.approach-section h2 {
+  font-size: 36px;
+  color: var(--navy);
+  text-align: center;
+  margin-bottom: 18px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.approach-section > .container > p {
+  max-width: 900px;
+  margin: 0 auto 48px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+  text-align: center;
+  font-weight: 400;
+}
+
+.approach-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 32px;
+}
+
+.step {
+  background: var(--white);
+  padding: 32px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.step:hover {
+  transform: translateY(-4px);
+}
+
+.step-number {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 12px;
+  letter-spacing: -0.5px;
+}
+
+.step h4 {
+  color: var(--navy);
+  font-size: 16px;
+  margin: 0 0 12px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.step p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Contact Section - Override for About Page */
+.contact-section {
+  background: var(--navy);
+  color: var(--white);
+  padding: 80px 0;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 40px;
+  align-items: start;
+}
+
+.contact-left h3 {
+  font-size: 32px;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.contact-left p {
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.contact-card {
+  background: var(--white);
+  color: var(--navy);
+  padding: 24px;
+  border-radius: 6px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+}
+
+.contact-card h4 {
+  margin-top: 0;
+  color: var(--navy);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.contact-card p {
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+.contact-card a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact-card a:hover {
+  text-decoration: underline;
+}
+
+.contact-card .note {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 12px;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .hero-about h1 {
+    font-size: 36px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .promises-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-about {
+    padding: 60px 0;
+  }
+
+  .hero-about h1 {
+    font-size: 28px;
+  }
+
+  .hero-about p {
+    font-size: 16px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .approach-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .mission-content h2,
+  .core-values-section h2,
+  .brand-promise-section h2,
+  .why-choose-about h2,
+  .approach-section h2 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+  }
+}
